@@ -1,0 +1,18 @@
+{
+  "model_type": "t5",
+  "architectures": [
+    "T5ForConditionalGeneration"
+  ],
+  "vocab_size": 32100,
+  "d_model": 32,
+  "d_ff": 64,
+  "d_kv": 8,
+  "num_heads": 4,
+  "num_layers": 1,
+  "num_decoder_layers": 1,
+  "dropout_rate": 0.0,
+  "decoder_start_token_id": 0,
+  "pad_token_id": 0,
+  "eos_token_id": 1,
+  "feed_forward_proj": "relu"
+}

@@ -1,0 +1,43 @@
+{
+  "warmup_epochs": 200,
+  "epochs": 2000,
+  "batch_size": 8192,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "e_dim": 32,
+  "layers": [
+    2048,
+    1024,
+    512,
+    256,
+    128,
+    64
+  ],
+  "num_emb_list": [
+    256,
+    256,
+    256,
+    256
+  ],
+  "quant_loss_weight": 1.0,
+  "sk_epsilons": [
+    0.0,
+    0.0,
+    0.0,
+    0.003
+  ],
+  "sk_iters": 50,
+  "kmeans_iters": 10,
+  "kmeans_n_init": 10,
+  "kmeans_backend": "kmeans",
+  "regularizer": "sigreg",
+  "reg_weight": 0.01,
+  "reg_schedule": "constant",
+  "num_projections": 256,
+  "sig_sigma": 1.0,
+  "sig_integration_limit": 3.0,
+  "sig_integration_points": 17,
+  "seed": 42,
+  "num_workers": 0,
+  "eval_step": 10
+}
